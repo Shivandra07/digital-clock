@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-image: url("https://www.creativefabrica.com/wp-content/uploads/2022/05/17/pastel-aesthetic-background-Graphics-30684243-1.jpg");
+    
+    background-size: cover;
+    
+    height: 100vh;
+
+
+}
+
+#main{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+#clock{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    width: 500px;
+    border-style: solid;
+    border-color:#00ff88;
+    box-shadow: 0 0 20px rgba(0,255,136,0.5);
+    box-sizing: 1.5px;
+    border-radius: 20px;
+}
+
+h1{
+    font-size: 5rem;
+    font-weight: bold;
+    color: #00ff88;
+}
+
